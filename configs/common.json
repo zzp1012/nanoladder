@@ -1,0 +1,38 @@
+{
+  "world_size": 8,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "training": {
+    "head_dim": 128,
+    "vocab": 50304,
+    "seq_len": 4096,
+    "microbatch": 1,
+    "val_offset": 50000000,
+    "val_batches": 256,
+    "adamw_beta1": 0.95,
+    "beta2": 0.95,
+    "eps": 1e-08,
+    "muon_momentum": 0.95,
+    "muon_nesterov": true,
+    "warmup_fraction": 0.01,
+    "min_lr_ratio": 0.05
+  },
+  "recipes": {
+    "muon": {
+      "optimizer": "muon",
+      "weight_decay": 0.0
+    },
+    "muonw": {
+      "optimizer": "muon",
+      "weight_decay": 0.1
+    },
+    "muonc": {
+      "optimizer": "muonc",
+      "weight_decay": 0.4,
+      "adam_weight_decay": 0.05
+    }
+  }
+}

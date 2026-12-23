@@ -1,0 +1,21 @@
+{
+  "width": 1024,
+  "layers": 12,
+  "tokens": 2894069760,
+  "training_flops": 4390382915058401280,
+  "muon": {
+    "batch_sequences": 128,
+    "steps": 5520,
+    "lr": 0.002063494398787168
+  },
+  "muonw": {
+    "batch_sequences": 96,
+    "steps": 7360,
+    "lr": 0.0029882489389535818
+  },
+  "muonc": {
+    "batch_sequences": 96,
+    "steps": 7360,
+    "lr": 0.0028522397858746465
+  }
+}
